@@ -1,0 +1,262 @@
+.desk {
+  padding: 36px 0 80px;
+  overflow-wrap: anywhere;
+}
+.desk h1 {
+  font-size: clamp(46px, 7vw, 74px);
+}
+.desk h2 {
+  font-size: 32px;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin: 24px 0 16px;
+}
+.desk h3 {
+  margin: 28px 0 14px;
+}
+.desk p,
+.desk li {
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: none;
+  color: #524f49;
+}
+.desk p {
+  white-space: pre-wrap;
+}
+.desk button,
+.desk a {
+  font-size: 14px;
+  font-weight: 750;
+}
+.desk button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.desk small {
+  text-transform: uppercase;
+  font-size: 12px;
+}
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.spread,
+.detail > .row:first-child {
+  justify-content: space-between;
+}
+.switch {
+  margin: 30px 0;
+  border-bottom: 1px solid #bbb6aa;
+  gap: 2px;
+}
+.switch button {
+  padding: 14px 20px;
+  border-radius: 8px 8px 0 0;
+}
+.outline {
+  border: 1px solid #bdb8aa;
+  border-radius: 7px;
+  padding: 10px 14px;
+}
+.desk details {
+  margin: 24px 0;
+  padding: 18px;
+  background: #efece1;
+  border-radius: 12px;
+}
+.desk summary {
+  cursor: pointer;
+  font-weight: 800;
+}
+.desk details p {
+  margin: 12px 0;
+}
+.shell {
+  background: #22221f;
+  color: white;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-radius: 8px;
+  margin: 14px 0;
+}
+.shell code {
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+.shell button {
+  border: 0;
+  padding: 4px;
+  flex-shrink: 0;
+  color: #ff8857;
+}
+.counts {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 26px 0;
+}
+.counts button,
+.queue button,
+.paper {
+  background: #fffdf7;
+  border: 1px solid #d9d5ca;
+  border-radius: 12px;
+  padding: 18px;
+}
+.counts button,
+.queue button {
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  text-transform: capitalize;
+}
+.counts strong {
+  font-size: 28px;
+}
+.desk .selected {
+  box-shadow: inset 0 0 0 1px #ea632e;
+  background: #ffebdc;
+  border-color: #ea632e;
+}
+.filters {
+  align-items: end;
+  margin-bottom: 26px;
+}
+.desk label {
+  font-size: 13px;
+  font-weight: 800;
+  display: grid;
+  gap: 8px;
+  flex: 1;
+}
+.filters label:first-child {
+  flex: 2;
+  min-width: 190px;
+}
+.desk label span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.desk input:not([hidden]),
+.desk select,
+.desk textarea {
+  width: 100%;
+  background: #fffdf7;
+  border: 1px solid #c9c3b8;
+  border-radius: 7px;
+  font: 600 14px "Manrope Variable";
+  padding: 11px;
+  color: inherit;
+  accent-color: #e65d25;
+}
+.desk textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
+}
+.columns.equal {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.queue,
+.form {
+  display: grid;
+  gap: 16px;
+}
+.queue button {
+  text-transform: none;
+  font-size: 17px;
+  align-items: stretch;
+}
+.paper {
+  padding: 28px;
+}
+.paper h3:first-child {
+  margin-top: 0;
+}
+.detail p + .row,
+.preview + .row {
+  margin-top: 22px;
+}
+.tag {
+  background: #e6e2d6;
+  border-radius: 16px;
+  padding: 4px 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.tag.high {
+  background: #ffcfb6;
+}
+.event {
+  display: grid;
+  gap: 5px;
+  border-top: 1px solid #dedbd1;
+  padding: 12px 0;
+  font-size: 14px;
+}
+.event time {
+  font: 12px "IBM Plex Mono";
+  color: #716c61;
+}
+.desk [role="alert"] {
+  color: #a62b05;
+}
+.desk li {
+  margin-bottom: 8px;
+}
+.desk ul,
+.desk ol {
+  padding-left: 22px;
+}
+@media (max-width: 850px) {
+  .columns,
+  .columns.equal {
+    grid-template-columns: 100%;
+  }
+  .counts {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .counts button {
+    padding: 10px;
+  }
+  .switch button {
+    padding: 10px;
+    font-size: 13px;
+  }
+  .switch svg {
+    display: none;
+  }
+  .paper {
+    padding: 16px;
+  }
+  .queue {
+    max-height: 300px;
+    overflow: auto;
+  }
+  .filters label {
+    min-width: 100px;
+  }
+  .desk .row {
+    gap: 6px;
+  }
+  .shell {
+    flex-wrap: wrap;
+  }
+  .desk select {
+    min-width: 0;
+  }
+}

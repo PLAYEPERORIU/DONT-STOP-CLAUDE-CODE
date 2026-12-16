@@ -1,12 +1,12 @@
 {
   "name": "dont-stop-claude-code",
   "version": "1.0.0",
-  "description": "Don't stop, your Claude Code!",
-  "main": "index.js",
+  "description": "Plan, review and implement repository tasks with NVIDIA Nemotron and Claude Code",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test",
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "keep": "node cli/index.mjs"
   },
   "repository": {
     "type": "git",
@@ -22,10 +22,19 @@
   "dependencies": {
     "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource/ibm-plex-mono": "^5.3.2",
+    "diff": "^8.0.4",
     "lucide-react": "^1.93.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vite": "^6.4.6"
+    "vite": "^6.4.6",
+    "zod": "^4.6.7"
   },
-  "private": "true"
+  "private": true,
+  "bin": {
+    "dscc": "cli/index.mjs"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
 }

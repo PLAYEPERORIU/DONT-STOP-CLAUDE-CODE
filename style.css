@@ -356,3 +356,15 @@ code {
     font-size: 34px;
   }
 }
+@media (max-width: 850px) {
+  nav > a.desk-link:not(.github) {
+    display: flex;
+    font-size: 13px;
+  }
+  nav {
+    gap: 8px;
+  }
+  .github svg:last-child {
+    display: none;
+  }
+}
