@@ -1,0 +1,31 @@
+{
+  "name": "dont-stop-claude-code",
+  "version": "1.0.0",
+  "description": "Don't stop, your Claude Code!",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PLAYEPERORIU/DONT-STOP-CLAUDE-CODE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PLAYEPERORIU/DONT-STOP-CLAUDE-CODE/issues"
+  },
+  "homepage": "https://github.com/PLAYEPERORIU/DONT-STOP-CLAUDE-CODE#readme",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6"
+  },
+  "private": "true"
+}

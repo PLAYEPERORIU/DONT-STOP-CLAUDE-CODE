@@ -1,0 +1,358 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #faf8ef;
+  color: #1c1b18;
+  font:
+    600 16px "Manrope Variable",
+    sans-serif;
+}
+main,
+nav {
+  width: min(1120px, 89%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid #dedbd0;
+}
+nav,
+strong,
+button,
+a,
+.actions,
+.bar,
+small,
+.lights,
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+nav {
+  height: 87px;
+  gap: 38px;
+  font-size: 15px;
+  font-weight: 750;
+}
+strong {
+  margin-right: auto;
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+.logo {
+  font: 900 43px Arial;
+  color: #f65a26;
+}
+button,
+a {
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  width: fit-content;
+}
+button:hover,
+a:hover {
+  color: #e65120;
+}
+button svg,
+a svg {
+  width: 18px;
+  height: 18px;
+}
+.github {
+  border: 1.5px solid;
+  padding: 10px 16px;
+  border-radius: 8px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 54% 46%;
+  align-items: center;
+  padding: 86px 0 80px;
+}
+.hero > svg {
+  width: 105%;
+  margin-left: -3%;
+  margin-top: 20px;
+}
+small,
+code,
+section,
+pre {
+  font:
+    400 13px "IBM Plex Mono",
+    monospace;
+}
+small {
+  letter-spacing: 0.55px;
+}
+i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff632d;
+}
+h1 {
+  font-size: clamp(54px, 6.47vw, 82px);
+  font-weight: 900;
+  line-height: 0.99;
+  letter-spacing: -0.073em;
+  margin: 26px 0 22px;
+}
+h1 span,
+#how small {
+  color: #fa5e29;
+}
+p {
+  font-size: 19px;
+  color: #56544e;
+  line-height: 1.58;
+  max-width: 488px;
+  margin: 0;
+}
+.actions {
+  margin-top: 34px;
+  gap: 30px;
+  font-weight: 800;
+}
+.btn {
+  padding: 16px 24px;
+  border: 2px solid #201f1b;
+  border-radius: 9px;
+  background: #ff6835;
+  box-shadow: 0 4px #201f1b;
+  font-weight: 800;
+}
+.btn:hover {
+  color: black;
+  background: #ff8056;
+  transform: translateY(-2px);
+}
+.btn svg {
+  width: 22px;
+  height: 22px;
+}
+.actions a svg {
+  transform: rotate(90deg);
+}
+section,
+pre {
+  background: #1e1e1c;
+  color: #f8f6eb;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 0 #dedbd1;
+  font-size: 15px;
+  line-height: 2;
+  scroll-margin: 40px;
+}
+.bar {
+  height: 55px;
+  background: #292927;
+  border-bottom: 1px solid #41413e;
+  justify-content: space-between;
+  padding: 0 24px;
+  font-size: 13px;
+  color: #c4c2ba;
+}
+.lights {
+  gap: 8px;
+}
+.lights i {
+  width: 12px;
+  height: 12px;
+  background: #ff695e;
+}
+i:nth-child(2) {
+  background: #ffc350;
+}
+i:nth-child(3) {
+  background: #70cd86;
+}
+.bar button {
+  font-size: 12px;
+  gap: 6px;
+}
+.bar svg {
+  width: 13px;
+}
+article {
+  padding: 24px 32px 32px;
+}
+b,
+.cursor {
+  color: #ff814d;
+}
+em {
+  color: #94d498;
+  font-style: normal;
+}
+article div:first-child {
+  margin-bottom: 12px;
+}
+.cursor {
+  display: inline-block;
+  background: currentColor;
+  width: 8px;
+  height: 15px;
+  margin-left: 6px;
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+#how {
+  padding: 100px 0;
+}
+h2 {
+  font-size: 44px;
+  letter-spacing: -2px;
+  margin: 12px 0 30px;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+  margin-bottom: 36px;
+}
+.steps > div {
+  border-top: 1px solid #ccc7ba;
+  padding-top: 22px;
+}
+h3 {
+  font-size: 22px;
+  letter-spacing: -1px;
+  margin: 12px 0;
+}
+.steps p {
+  font-size: 16px;
+}
+dialog {
+  background: #faf8ef;
+  border: 0;
+  border-radius: 16px;
+  padding: 32px;
+  width: min(550px, 95vw);
+  color: inherit;
+}
+dialog::backdrop {
+  background: #15141299;
+}
+.close {
+  position: absolute;
+  right: 26px;
+  top: 26px;
+}
+dialog p {
+  font-size: 15px;
+  margin: 16px 0;
+}
+dialog a:not(.btn) {
+  display: inline;
+  text-decoration: underline;
+}
+dialog h2 {
+  margin-bottom: 10px;
+}
+.tabs button {
+  padding: 8px 14px;
+  border: 1px solid;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.active {
+  background: #222;
+  color: white;
+}
+pre {
+  position: relative;
+  padding: 18px 42px 18px 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.7;
+  box-shadow: none;
+}
+pre button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+code {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 850px) {
+  nav {
+    gap: 18px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 48px 0 24px;
+  }
+  .hero > svg {
+    width: min(100%, 470px);
+    margin: 20px auto 0;
+  }
+  h1 {
+    font-size: min(12vw, 80px);
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .hero p {
+    font-size: 17px;
+  }
+  nav > a:not(.github),
+  nav > button {
+    display: none;
+  }
+  nav {
+    height: 72px;
+  }
+  .actions {
+    gap: 18px;
+    font-size: 14px;
+  }
+  .btn {
+    padding: 13px 16px;
+  }
+  small {
+    font-size: 11px;
+  }
+  article {
+    padding: 18px;
+    font-size: 12px;
+  }
+  .bar {
+    padding: 0 12px;
+    font-size: 11px;
+  }
+  .github {
+    padding: 8px;
+    font-size: 13px;
+  }
+  strong {
+    font-size: 17px;
+  }
+  .logo {
+    font-size: 34px;
+  }
+  dialog {
+    padding: 22px;
+  }
+  h2 {
+    font-size: 34px;
+  }
+}
